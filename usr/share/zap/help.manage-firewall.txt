@@ -3,7 +3,7 @@ Managing the Tribblix firewall
 
 The firewall in illumos is ipfilter. At present, zap provides a basic
 interface to manage ipfilter, allowing you to enable, disable, and
-check the status of ipfliter, with the following subcommands:
+check the status of ipfilter, with the following subcommands:
 
     zap manage-firewall status
     zap manage-firewall enable
